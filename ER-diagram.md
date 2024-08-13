@@ -1,4 +1,7 @@
 ```mermaid
+users ||--o{ seminars : "1人のユーザーは複数の勉強会に参加する"
+seminars ||--o{ users : "1つの勉強会には複数のユーザーが参加する"
+
 erDiagram
   users {
     int id PK
