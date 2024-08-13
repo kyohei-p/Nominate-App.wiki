@@ -1,4 +1,4 @@
-erDiagram
+```mermaid
   users {
     int id PK
     string name
@@ -8,3 +8,4 @@ erDiagram
     timestamp discard_at
     int theme_id FK
   }
+```
