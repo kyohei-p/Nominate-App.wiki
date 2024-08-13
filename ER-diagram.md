@@ -3,7 +3,7 @@ erDiagram
   users {
     int id PK
     string name
-    string role  // 参加者(participant)または主催者(organizer)
+    boolean role
     timestamp created_at
     timestamp updated_at
     timestamp discard_at
