@@ -1,4 +1,5 @@
 ```mermaid
+erDiagram
   users {
     int id PK
     string name
