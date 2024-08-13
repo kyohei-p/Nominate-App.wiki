@@ -7,6 +7,16 @@ erDiagram
     timestamp created_at
     timestamp updated_at
     timestamp discard_at
-    int theme_id FK
+    int seminar_id FK
+  }
+
+  seminars  {
+    int id PK
+    string theme
+    datetime seminar_day 
+    timestamp created_at
+    timestamp updated_at
+    timestamp discard_at
+    int user_id FK
   }
 ```
