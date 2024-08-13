@@ -1,11 +1,7 @@
-
 erDiagram
   users {
     bigint id PK
-    string name
-    boolean role
+    string name "ユーザー名"
     timestamp created_at
-    timestamp updated_at
-    timestamp discard_at
-    bigint theme_id FK
+    timestamp deleted_at
   }
