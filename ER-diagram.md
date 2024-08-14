@@ -1,7 +1,8 @@
 ```mermaid
-users ||--o{ seminars: ""
 
 erDiagram
+users ||--o{ seminars: ""
+
     users {
         int id PK
         string name
