@@ -11,7 +11,6 @@ seminars ||--|{ user_seminars: ""
         timestamp created_at
         timestamp updated_at
         timestamp discard_at
-        int seminar_id FK
     }
 
     seminars  {
