@@ -1,7 +1,7 @@
 ```mermaid
 
 erDiagram
-users ||--o{ seminars: ""
+users ||--|{ seminars: ""
 
     users {
         int id PK
@@ -21,4 +21,13 @@ users ||--o{ seminars: ""
         timestamp updated_at
         timestamp discard_at
     }
+
+    users_seminars  {
+        int user_id
+        int seminar_id
+        timestamp created_at
+        timestamp updated_at
+        timestamp discard_at
+    }
+
 ```
