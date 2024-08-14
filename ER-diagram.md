@@ -1,4 +1,5 @@
 ```mermaid
+users ||--o{ seminars: ""
 erDiagram
     users {
         int id PK
