@@ -2,6 +2,7 @@
 
 erDiagram
 users ||--|{ seminars: ""
+seminars ||--|{ users: ""
 
     users {
         int id PK
