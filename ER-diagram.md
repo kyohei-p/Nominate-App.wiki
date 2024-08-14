@@ -1,4 +1,3 @@
-```mermaid
 erDiagram
   users {
     int id PK
@@ -20,10 +19,9 @@ erDiagram
 
   user_seminars {
     int id PK
-    int user_id FK --users
-    int seminar_id FK --seminars
+    int user_id FK -- users
+    int seminar_id FK -- seminars
     timestamp created_at
     timestamp updated_at
     timestamp discard_at
   }
-```
