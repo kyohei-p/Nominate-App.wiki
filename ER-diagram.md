@@ -1,6 +1,4 @@
 ```mermaid
-users ||--o{ seminars : "1人のユーザーは複数の勉強会に参加する"
-
 erDiagram
   users {
     int id PK
@@ -22,8 +20,8 @@ erDiagram
 
   user_seminars {
     int id PK
-    int user_id FK
-    int seminar_id FK
+    int user_id FK --users
+    int seminar_id FK --seminars
     timestamp created_at
     timestamp updated_at
     timestamp discard_at
