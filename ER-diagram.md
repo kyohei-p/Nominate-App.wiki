@@ -11,7 +11,6 @@ seminars ||--|{ user_seminars: ""
         boolean role
         timestamp created_at
         timestamp updated_at
-        timestamp discard_at
     }
 
     seminars  {
@@ -20,7 +19,6 @@ seminars ||--|{ user_seminars: ""
         datetime seminar_day 
         timestamp created_at
         timestamp updated_at
-        timestamp discard_at
     }
 
     user_seminars  {
