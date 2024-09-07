@@ -8,6 +8,7 @@ seminars ||--|{ user_seminars: ""
         int id PK
         string name
         string email
+        string password
         boolean role
         timestamp created_at
         timestamp updated_at
