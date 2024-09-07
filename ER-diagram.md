@@ -10,16 +10,16 @@ seminars ||--|{ user_seminars: ""
         string email
         string password
         boolean role
-        timestamp created_at
-        timestamp updated_at
+        datetime created_at
+        datetime updated_at
     }
 
     seminars  {
         int id PK
         string theme
         datetime seminar_day 
-        timestamp created_at
-        timestamp updated_at
+        datetime created_at
+        datetime updated_at
     }
 
     user_seminars  {
